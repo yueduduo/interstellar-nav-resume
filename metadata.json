@@ -1,0 +1,5 @@
+{
+  "name": "Interstellar Portfolio",
+  "description": "A 3D interactive personal resume where a robot navigates a galaxy of projects. Features a Gemini-powered Ship AI for Q&A.",
+  "requestFramePermissions": []
+}
